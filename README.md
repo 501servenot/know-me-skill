@@ -40,10 +40,10 @@ know-me-skill/                       # 本仓库 = skill 的源码仓库
 
 ```bash
 # 全局安装到 ~/.cursor/skills/、~/.claude/skills/ 等
-npx skills add 501servernot/know-me-skill -g
+npx skills add 501servenot/know-me-skill -g
 
 # 或只列出不安装
-npx skills add 501servernot/know-me-skill --list
+npx skills add 501servenot/know-me-skill --list
 ```
 
 > 安装后会自动把 `skills/know-me/` 拷到本机对应 agent 的 skill 目录。

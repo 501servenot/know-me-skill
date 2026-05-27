@@ -36,14 +36,14 @@ know-me-skill/                       # 本仓库 = skill 的源码仓库
 
 ## 安装
 
-### 方式 0：用 `npx skills` 一键安装（推荐给别人使用）
+### 方式 0：用 `npx skills` 一键安装
 
 ```bash
 # 全局安装到 ~/.cursor/skills/、~/.claude/skills/ 等
-npx skills add mrzhang/know-me-skill -g
+npx skills add 501servernot/know-me-skill -g
 
 # 或只列出不安装
-npx skills add mrzhang/know-me-skill --list
+npx skills add 501servernot/know-me-skill --list
 ```
 
 > 安装后会自动把 `skills/know-me/` 拷到本机对应 agent 的 skill 目录。
@@ -113,10 +113,3 @@ on strong signals as defined in `signals.md` and `update-protocol.md`.
 - 同步多设备建议：另起一个 **private** git 仓库放 `profile.md`，与本仓库解耦。
 
 ---
-
-## 后续可扩展
-
-- `scripts/inspect.py`：把 profile.md 渲染成可视化报表
-- `scripts/diff-since.py`：看最近 N 天画像怎么变了
-- 多用户画像（如果一个 agent 服务多人）
-- 跨设备同步策略（git private repo / iCloud / Dropbox）
